@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Carmen Family Italy — Venice + Limone + Cinque Terre</title>
+<style>
+  :root {
+    --bg:#0b1220; --card:#0f1a2d; --ink:#eaf0ff; --muted:#b8c4e6;
+    --line:rgba(255,255,255,0.12); --pill:rgba(255,255,255,0.12);
+    --accent:#7c3aed; --accent2:#0ea5e9;
+  }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    background: radial-gradient(1200px 800px at 10% 10%, rgba(124,58,237,0.25), transparent 60%),
+                radial-gradient(1000px 700px at 90% 0%, rgba(14,165,233,0.18), transparent 60%), var(--bg);
+    color:var(--ink); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 22px 18px 60px; }
+  .hero { border-radius: 22px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(0,0,0,0.35); }
+  .hero img { width:100%; display:block; }
+  .row { display:grid; grid-template-columns: 1fr; gap: 14px; margin-top: 16px; }
+  .card { background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    border: 1px solid var(--line); border-radius: 18px; padding: 16px 16px; }
+  .h2 { font-size: 20px; margin: 0 0 8px; font-weight: 900; letter-spacing: 0.2px; }
+  .h3 { font-size: 16px; margin: 14px 0 6px; font-weight: 900; color:#fff; }
+  .p { margin: 8px 0; color: var(--muted); line-height: 1.55; }
+  .pill { display:inline-block; padding: 8px 12px; border-radius: 999px; background: var(--pill); border: 1px solid var(--line);
+    margin: 6px 8px 0 0; font-weight: 700; color: var(--ink); font-size: 13px; }
+  a { color: #a7d8ff; text-decoration: none; } a:hover { text-decoration: underline; }
+  .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+  .attraction { display:grid; grid-template-columns: 140px 1fr; gap: 14px; align-items: stretch; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(0,0,0,0.18); }
+  .attraction .img { background: rgba(255,255,255,0.06); display:flex; align-items:center; justify-content:center; padding: 10px; }
+  .attraction img { width: 120px; height: 120px; border-radius: 14px; border: 1px solid var(--line); object-fit:cover; }
+  .attraction .content { padding: 12px 12px 12px 0; }
+  .title { font-weight: 900; font-size: 16px; margin: 2px 0 4px; }
+  .meta { color: var(--muted); font-size: 13px; line-height: 1.4; }
+  table { width:100%; border-collapse: collapse; margin-top: 10px; overflow:hidden; border-radius: 14px; border: 1px solid var(--line); }
+  th, td { padding: 10px 10px; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 13px; }
+  th { text-align:left; background: rgba(255,255,255,0.06); font-weight: 900; }
+  tr:last-child td { border-bottom: none; }
+  .small { font-size: 12px; color: var(--muted); }
+  .divider { height:1px; background: var(--line); margin: 14px 0; }
+  ul { margin:8px 0 8px 20px; color:var(--muted); line-height:1.55; }
+  li { margin: 4px 0; }
+  b { color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><img alt="Trip hero" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn4eu8J+HuSBDYXJtZW4gRmFtaWx5IEl0YWx5Ij4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxNmEzNGEiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlZjQ0NDQiIHN0b3Atb3BhY2l0eT0iLjg1Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI3MCUiIGN5PSIzMCUiIHI9IjcwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjIyIi8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICAgICAgPGZpbHRlciBpZD0icyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iMTAiIHN0ZERldmlhdGlvbj0iMTgiIGZsb29kLWNvbG9yPSIjMDAwIiBmbG9vZC1vcGFjaXR5PSIuMjUiLz4KICAgICAgICA8L2ZpbHRlcj4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjZykiLz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI3IpIi8+CiAgICAgIDxnIG9wYWNpdHk9Ii4yNSIgZmlsbD0iIzBiMTIyMCI+CiAgICAgICAgPHJlY3QgeD0iMCIgeT0iMzYwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNjAiLz4KICAgICAgICA8cmVjdCB4PSI0MCIgeT0iMzMwIiB3aWR0aD0iODAiIGhlaWdodD0iMTkwIi8+PHJlY3QgeD0iMTUwIiB5PSIyOTAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIyMzAiLz4KICAgICAgICA8cmVjdCB4PSIyNTAiIHk9IjMxNSIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIyMDUiLz48cmVjdCB4PSI0MjAiIHk9IjI3MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjI1MCIvPgogICAgICAgIDxwYXRoIGQ9Ik01NjAgNTIwVjMzMGg1MHYtNDVoNDV2NDVoNTV2MTkweiIvPgogICAgICAgIDxwYXRoIGQ9Ik03NjAgNTIwVjM1MGg1NXYtODBoNDB2ODBoNTV2MTcweiIvPgogICAgICAgIDxwYXRoIGQ9Ik05NjUgNTIwVjM0MGgxMzB2MTgweiIvPgogICAgICA8L2c+CiAgICAgIDxnIGZpbHRlcj0idXJsKCNzKSI+CiAgICAgICAgPGNpcmNsZSBjeD0iMTcwIiBjeT0iMTgwIiByPSIxMjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xNiIvPgogICAgICAgIDx0ZXh0IHg9Ijk1IiB5PSIyMjAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksU2Vnb2UgVUksQXJpYWwiIGZvbnQtc2l6ZT0iOTIiPvCfh67wn4e5PC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn4eu8J+HuSBDYXJtZW4gRmFtaWx5IEl0YWx5PC90ZXh0PgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjIzMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyOCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNjAwIj5KdWx5IDI4IOKAkyBBdWcgNiDigKIgOSBuaWdodHMg4oCiIFZlbmljZSArIExpbW9uZSArIENpbnF1ZSBUZXJyZTwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyODIiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+V2F0ZXItZmlyc3Q8L3RleHQ+PHJlY3QgeD0iNjM3IiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMjgyIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iNjYyIiB5PSIzNDAiPlRyYWluLXNtYXJ0PC90ZXh0PjxyZWN0IHg9IjkzNCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1OSIgeT0iMzQwIj5JdGFsaWFuIHN1bW1lcjwvdGV4dD4KICAgICAgPC9nPgogICAgPC9zdmc+"/></div>
+<div class="row">
+<div class="card">
+<div class="h2">🔥 Quick vibe check</div>
+<div class="p"><b>Locked direction:</b> Venice → Limone sul Garda → Cinque Terre. This is the “Italian summer vacation” version: water-first, scenic, relaxed, walkable, train-smart, and not museum-heavy.</div>
+<span class="pill">3 nights Venice</span>
+<span class="pill">3 nights Limone sul Garda 🍋</span>
+<span class="pill">3 nights Cinque Terre</span>
+<span class="pill">Fly into Venice / out of Milan</span>
+</div>
+<div class="card">
+<div class="h2">💸 Budget reality check</div>
+<div class="p"><b>Target family budget:</b> approximately <b>$10,000–$15,000 total including flights</b>. That is doable only if we stay disciplined: open-jaw flights, hybrid lodging, no luxury hotels, and no overbooking private tours every day.</div>
+<div class="p"><b>KILLCRITIC:</b> late July/early August is peak pricing. For a family of five, the budget pressure is not food — it is flights + family-size lodging. The smartest structure is <b>Venice hotel + Lake Garda apartment + Monterosso hotel/apartment</b>.</div>
+</div>
+<div class="card">
+<div class="h2">🇮🇹 Carmen’s final route</div>
+<table>
+<tr><th>Dates</th><th>Nights</th><th>Base</th><th>Purpose</th><th>Transfer</th></tr>
+<tr><td>July 28–31</td><td>3</td><td>Venice</td><td>Arrival, canals, easy magic, Lido option</td><td>Arrive VCE</td></tr>
+<tr><td>July 31–Aug 3</td><td>3</td><td>Limone sul Garda</td><td>Lake, boats, swimming, Italian vacation energy</td><td>~3–4 hrs from Venice</td></tr>
+<tr><td>Aug 3–6</td><td>3</td><td>Monterosso / Cinque Terre</td><td>Beach, village-hopping, private/ferry boat day</td><td>~5–6 hrs from Limone</td></tr>
+<tr><td>Aug 6</td><td>—</td><td>Milan departure</td><td>Fly home</td><td>~3–3.5 hrs from Monterosso to Milan</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="h2">🧨 KILLCRITIC verdict</div>
+<div class="p"><b>Rome is out for this version</b> because Carmen is not asking for monuments, heat, and chaos. Sicily is out because it deserves its own trip and does not pair cleanly with Cinque Terre in 9 nights.</div>
+<div class="p"><b>Limone sul Garda is the right “yes, but…” choice.</b> It is the town Carmen reacted to in the video, and it is stunning. The tradeoff is logistics: it is not directly on a major rail line, so arrival requires train + ferry or train + transfer. If the family accepts one more coordinated transfer day, Limone is worth it.</div>
+</div>
+<div class="card">
+<div class="h2">🗺️ Transfer map + travel times</div>
+<table>
+<tr><th>Move</th><th>Best method</th><th>Approx time</th><th>KILLCRITIC</th></tr>
+<tr><td>Venice Airport → Venice hotel</td><td>Alilaguna water bus / water taxi / land taxi + walk</td><td>45–90 min</td><td>Do not choose lodging deep in Venice with heavy bridge/stair drama.</td></tr>
+<tr><td>Venice → Limone sul Garda</td><td>Train Venice → Verona/Desenzano/Peschiera + ferry or transfer north to Limone</td><td>~3–4 hrs</td><td>Beautiful payoff, slightly more coordination.</td></tr>
+<tr><td>Limone → Monterosso</td><td>Transfer/ferry south + train via Milan/Genova/La Spezia depending schedule</td><td>~5–6 hrs</td><td>Longest travel day. Worth it because Cinque gets 3 full nights.</td></tr>
+<tr><td>Monterosso → Milan airport</td><td>Train to Milano Centrale + airport train/bus</td><td>~3–3.5 hrs to Milan, more to MXP</td><td>Book later flight or consider airport hotel if departure is early.</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="h2">🇮🇹 Must-see shortlist</div>
+<div class="grid2">
+<div class="attraction">
+<div class="img"><img alt="Venice tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn5qkIFZlbmljZSI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii45NSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2MzYWVkIiBzdG9wLW9wYWNpdHk9Ii44NSIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNzAlIiBjeT0iMzAlIiByPSI3MCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgICAgIDxmaWx0ZXIgaWQ9InMiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEwIiBzdGREZXZpYXRpb249IjE4IiBmbG9vZC1jb2xvcj0iIzAwMCIgZmxvb2Qtb3BhY2l0eT0iLjI1Ii8+CiAgICAgICAgPC9maWx0ZXI+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNyKSIvPgogICAgICA8ZyBvcGFjaXR5PSIuMjUiIGZpbGw9IiMwYjEyMjAiPgogICAgICAgIDxyZWN0IHg9IjAiIHk9IjM2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTYwIi8+CiAgICAgICAgPHJlY3QgeD0iNDAiIHk9IjMzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjE1MCIgeT0iMjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjMwIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSIzMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjA1Ii8+PHJlY3QgeD0iNDIwIiB5PSIyNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyNTAiLz4KICAgICAgICA8cGF0aCBkPSJNNTYwIDUyMFYzMzBoNTB2LTQ1aDQ1djQ1aDU1djE5MHoiLz4KICAgICAgICA8cGF0aCBkPSJNNzYwIDUyMFYzNTBoNTV2LTgwaDQwdjgwaDU1djE3MHoiLz4KICAgICAgICA8cGF0aCBkPSJNOTY1IDUyMFYzNDBoMTMwdjE4MHoiLz4KICAgICAgPC9nPgogICAgICA8ZyBmaWx0ZXI9InVybCgjcykiPgogICAgICAgIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4MCIgcj0iMTIwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTYiLz4KICAgICAgICA8dGV4dCB4PSI5NSIgeT0iMjIwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLFNlZ29lIFVJLEFyaWFsIiBmb250LXNpemU9IjkyIj7wn5qkPC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn5qkIFZlbmljZTwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+Q2FuYWxzICsgQ2FubmFyZWdpbzwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div>
+<div class="content">
+<div class="title">🚤 Venice / Cannaregio</div>
+<div class="meta">Canals, cicchetti, Rialto, and one classic St. Mark’s morning without turning the trip into homework.<br/>
+              🔗 <a href="https://basilicasanmarco.skiperformance.com/en/store#/en/buy">St. Mark’s Basilica tickets</a> • 🔗 <a href="https://palazzoducale.visitmuve.it/en/visitor-information/">Doge’s Palace</a><br/>
+              💰 Basilica/Doge’s Palace: paid timed entries</div>
+</div>
+</div>
+<div class="attraction">
+<div class="img"><img alt="Lake Garda tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn42LIExpbW9uZSBzdWwgR2FyZGEiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB4Mj0iMSIgeTE9IjAiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyYzU1ZSIgc3RvcC1vcGFjaXR5PSIuOTUiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIuODUiLz4KICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjcwJSIgY3k9IjMwJSIgcj0iNzAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICAgICAgPC9yYWRpYWxHcmFkaWVudD4KICAgICAgICA8ZmlsdGVyIGlkPSJzIiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNDAlIj4KICAgICAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIxMCIgc3RkRGV2aWF0aW9uPSIxOCIgZmxvb2QtY29sb3I9IiMwMDAiIGZsb29kLW9wYWNpdHk9Ii4yNSIvPgogICAgICAgIDwvZmlsdGVyPgogICAgICA8L2RlZnM+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNnKSIvPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjcikiLz4KICAgICAgPGcgb3BhY2l0eT0iLjI1IiBmaWxsPSIjMGIxMjIwIj4KICAgICAgICA8cmVjdCB4PSIwIiB5PSIzNjAiIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE2MCIvPgogICAgICAgIDxyZWN0IHg9IjQwIiB5PSIzMzAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxOTAiLz48cmVjdCB4PSIxNTAiIHk9IjI5MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjIzMCIvPgogICAgICAgIDxyZWN0IHg9IjI1MCIgeT0iMzE1IiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjIwNSIvPjxyZWN0IHg9IjQyMCIgeT0iMjcwIiB3aWR0aD0iOTAiIGhlaWdodD0iMjUwIi8+CiAgICAgICAgPHBhdGggZD0iTTU2MCA1MjBWMzMwaDUwdi00NWg0NXY0NWg1NXYxOTB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTc2MCA1MjBWMzUwaDU1di04MGg0MHY4MGg1NXYxNzB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTk2NSA1MjBWMzQwaDEzMHYxODB6Ii8+CiAgICAgIDwvZz4KICAgICAgPGcgZmlsdGVyPSJ1cmwoI3MpIj4KICAgICAgICA8Y2lyY2xlIGN4PSIxNzAiIGN5PSIxODAiIHI9IjEyMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE2Ii8+CiAgICAgICAgPHRleHQgeD0iOTUiIHk9IjIyMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxTZWdvZSBVSSxBcmlhbCIgZm9udC1zaXplPSI5MiI+8J+NizwvdGV4dD4KICAgICAgPC9nPgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjE2NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSI1MCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9IjgwMCI+8J+NiyBMaW1vbmUgc3VsIEdhcmRhPC90ZXh0PgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjIzMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyOCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNjAwIj5MYWtlICsgbGVtb24tdG93biBkcmFtYTwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div>
+<div class="content">
+<div class="title">🍋 Limone sul Garda</div>
+<div class="meta">Carmen’s video town: lemon groves, dramatic cliffs, ferries, swimming, and true Italian lake vacation energy.<br/>
+              🔗 <a href="https://www.visitlimonesulgarda.com/en/">Limone visitor info</a> • 🔗 <a href="https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-garda/">Lake Garda ferries</a><br/>
+              💰 Ferries/activities vary by route</div>
+</div>
+</div>
+<div class="attraction">
+<div class="img"><img alt="Cinque Terre tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLim7UgQ2lucXVlIFRlcnJlIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmOTczMTYiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iLjg1Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI3MCUiIGN5PSIzMCUiIHI9IjcwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjIyIi8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICAgICAgPGZpbHRlciBpZD0icyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iMTAiIHN0ZERldmlhdGlvbj0iMTgiIGZsb29kLWNvbG9yPSIjMDAwIiBmbG9vZC1vcGFjaXR5PSIuMjUiLz4KICAgICAgICA8L2ZpbHRlcj4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjZykiLz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI3IpIi8+CiAgICAgIDxnIG9wYWNpdHk9Ii4yNSIgZmlsbD0iIzBiMTIyMCI+CiAgICAgICAgPHJlY3QgeD0iMCIgeT0iMzYwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNjAiLz4KICAgICAgICA8cmVjdCB4PSI0MCIgeT0iMzMwIiB3aWR0aD0iODAiIGhlaWdodD0iMTkwIi8+PHJlY3QgeD0iMTUwIiB5PSIyOTAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIyMzAiLz4KICAgICAgICA8cmVjdCB4PSIyNTAiIHk9IjMxNSIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIyMDUiLz48cmVjdCB4PSI0MjAiIHk9IjI3MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjI1MCIvPgogICAgICAgIDxwYXRoIGQ9Ik01NjAgNTIwVjMzMGg1MHYtNDVoNDV2NDVoNTV2MTkweiIvPgogICAgICAgIDxwYXRoIGQ9Ik03NjAgNTIwVjM1MGg1NXYtODBoNDB2ODBoNTV2MTcweiIvPgogICAgICAgIDxwYXRoIGQ9Ik05NjUgNTIwVjM0MGgxMzB2MTgweiIvPgogICAgICA8L2c+CiAgICAgIDxnIGZpbHRlcj0idXJsKCNzKSI+CiAgICAgICAgPGNpcmNsZSBjeD0iMTcwIiBjeT0iMTgwIiByPSIxMjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xNiIvPgogICAgICAgIDx0ZXh0IHg9Ijk1IiB5PSIyMjAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksU2Vnb2UgVUksQXJpYWwiIGZvbnQtc2l6ZT0iOTIiPuKbtTwvdGV4dD4KICAgICAgPC9nPgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjE2NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSI1MCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9IjgwMCI+4pu1IENpbnF1ZSBUZXJyZTwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+QmVhY2ggKyBib2F0IGRheTwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div>
+<div class="content">
+<div class="title">⛵ Cinque Terre / Monterosso</div>
+<div class="meta">Best family base for beach + luggage + train access. This is where the trip ends with water and sunsets.<br/>
+              🔗 <a href="https://www.parconazionale5terre.it/page.php?id=158">Cinque Terre Card</a> • 🔗 <a href="https://www.navigazionegolfodeipoeti.it/en/cinque-terre">Cinque Terre ferries</a><br/>
+              💰 Train card + ferry/private boat budget needed</div>
+</div>
+</div>
+<div class="attraction">
+<div class="img"><img alt="Boat tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn5ul77iPIEJvYXQgRGF5cyI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDZiNmQ0IiBzdG9wLW9wYWNpdHk9Ii45NSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjJjNTVlIiBzdG9wLW9wYWNpdHk9Ii44NSIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNzAlIiBjeT0iMzAlIiByPSI3MCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgICAgIDxmaWx0ZXIgaWQ9InMiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEwIiBzdGREZXZpYXRpb249IjE4IiBmbG9vZC1jb2xvcj0iIzAwMCIgZmxvb2Qtb3BhY2l0eT0iLjI1Ii8+CiAgICAgICAgPC9maWx0ZXI+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNyKSIvPgogICAgICA8ZyBvcGFjaXR5PSIuMjUiIGZpbGw9IiMwYjEyMjAiPgogICAgICAgIDxyZWN0IHg9IjAiIHk9IjM2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTYwIi8+CiAgICAgICAgPHJlY3QgeD0iNDAiIHk9IjMzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjE1MCIgeT0iMjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjMwIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSIzMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjA1Ii8+PHJlY3QgeD0iNDIwIiB5PSIyNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyNTAiLz4KICAgICAgICA8cGF0aCBkPSJNNTYwIDUyMFYzMzBoNTB2LTQ1aDQ1djQ1aDU1djE5MHoiLz4KICAgICAgICA8cGF0aCBkPSJNNzYwIDUyMFYzNTBoNTV2LTgwaDQwdjgwaDU1djE3MHoiLz4KICAgICAgICA8cGF0aCBkPSJNOTY1IDUyMFYzNDBoMTMwdjE4MHoiLz4KICAgICAgPC9nPgogICAgICA8ZyBmaWx0ZXI9InVybCgjcykiPgogICAgICAgIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4MCIgcj0iMTIwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTYiLz4KICAgICAgICA8dGV4dCB4PSI5NSIgeT0iMjIwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLFNlZ29lIFVJLEFyaWFsIiBmb250LXNpemU9IjkyIj7wn5ul77iPPC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn5ul77iPIEJvYXQgRGF5czwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+UmVzZXJ2ZSB0aGUgbWFnaWM8L3RleHQ+CiAgICAgIDxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjcwMCI+CiAgICAgICAgPHJlY3QgeD0iMzQwIiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iMzY1IiB5PSIzNDAiPkJvb2sgYWhlYWQ8L3RleHQ+PHJlY3QgeD0iNjE1IiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iNjQwIiB5PSIzNDAiPkZhbWlseS1mcmllbmRseTwvdGV4dD48cmVjdCB4PSI5MzAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI5NTUiIHk9IjM0MCI+U21hcnQgcGFjaW5nPC90ZXh0PgogICAgICA8L2c+CiAgICA8L3N2Zz4="/></div>
+<div class="content">
+<div class="title">🛥️ Boat days are the magic</div>
+<div class="meta">Lake Garda ferry day + Cinque Terre boat day are the emotional anchors. Treat these as core, not optional.<br/>
+              🔗 <a href="https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-garda/">Garda official ferry</a> • 🔗 <a href="https://www.navigazionegolfodeipoeti.it/en/timetables">Cinque ferry schedules</a><br/>
+              💰 Public ferry = lower cost; private Cinque boat = splurge</div>
+</div>
+</div>
+</div>
+</div>
+<div class="card">
+<div class="h2">✅ Book-first list</div>
+<div class="grid2">
+<div class="attraction">
+<div class="img"><img alt="Hotel tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn4+oIEhvdGVscyI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYTg1NWY3IiBzdG9wLW9wYWNpdHk9Ii45NSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii44NSIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNzAlIiBjeT0iMzAlIiByPSI3MCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgICAgIDxmaWx0ZXIgaWQ9InMiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEwIiBzdGREZXZpYXRpb249IjE4IiBmbG9vZC1jb2xvcj0iIzAwMCIgZmxvb2Qtb3BhY2l0eT0iLjI1Ii8+CiAgICAgICAgPC9maWx0ZXI+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNyKSIvPgogICAgICA8ZyBvcGFjaXR5PSIuMjUiIGZpbGw9IiMwYjEyMjAiPgogICAgICAgIDxyZWN0IHg9IjAiIHk9IjM2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTYwIi8+CiAgICAgICAgPHJlY3QgeD0iNDAiIHk9IjMzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjE1MCIgeT0iMjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjMwIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSIzMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjA1Ii8+PHJlY3QgeD0iNDIwIiB5PSIyNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyNTAiLz4KICAgICAgICA8cGF0aCBkPSJNNTYwIDUyMFYzMzBoNTB2LTQ1aDQ1djQ1aDU1djE5MHoiLz4KICAgICAgICA8cGF0aCBkPSJNNzYwIDUyMFYzNTBoNTV2LTgwaDQwdjgwaDU1djE3MHoiLz4KICAgICAgICA8cGF0aCBkPSJNOTY1IDUyMFYzNDBoMTMwdjE4MHoiLz4KICAgICAgPC9nPgogICAgICA8ZyBmaWx0ZXI9InVybCgjcykiPgogICAgICAgIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4MCIgcj0iMTIwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTYiLz4KICAgICAgICA8dGV4dCB4PSI5NSIgeT0iMjIwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLFNlZ29lIFVJLEFyaWFsIiBmb250LXNpemU9IjkyIj7wn4+oPC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn4+oIEhvdGVsczwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+TWlkLXJhbmdlIGZhbWlseSByZWNvczwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div>
+<div class="content">
+<div class="title">🏨 Lodging — BOOK FIRST</div>
+<div class="meta"><b>Highest risk item.</b> Family of 5 + August + water towns = limited inventory.<br/>
+              Venice: hotel. Limone: apartment or hotel. Monterosso: hotel/apartment.<br/>
+              🔗 Hotel links below</div>
+</div>
+</div>
+<div class="attraction">
+<div class="img"><img alt="Food tile" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn42dIEZvb2QiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB4Mj0iMSIgeTE9IjAiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2VmNDQ0NCIgc3RvcC1vcGFjaXR5PSIuOTUiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2Y5NzMxNiIgc3RvcC1vcGFjaXR5PSIuODUiLz4KICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjcwJSIgY3k9IjMwJSIgcj0iNzAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICAgICAgPC9yYWRpYWxHcmFkaWVudD4KICAgICAgICA8ZmlsdGVyIGlkPSJzIiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNDAlIj4KICAgICAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIxMCIgc3RkRGV2aWF0aW9uPSIxOCIgZmxvb2QtY29sb3I9IiMwMDAiIGZsb29kLW9wYWNpdHk9Ii4yNSIvPgogICAgICAgIDwvZmlsdGVyPgogICAgICA8L2RlZnM+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNnKSIvPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjcikiLz4KICAgICAgPGcgb3BhY2l0eT0iLjI1IiBmaWxsPSIjMGIxMjIwIj4KICAgICAgICA8cmVjdCB4PSIwIiB5PSIzNjAiIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE2MCIvPgogICAgICAgIDxyZWN0IHg9IjQwIiB5PSIzMzAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxOTAiLz48cmVjdCB4PSIxNTAiIHk9IjI5MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjIzMCIvPgogICAgICAgIDxyZWN0IHg9IjI1MCIgeT0iMzE1IiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjIwNSIvPjxyZWN0IHg9IjQyMCIgeT0iMjcwIiB3aWR0aD0iOTAiIGhlaWdodD0iMjUwIi8+CiAgICAgICAgPHBhdGggZD0iTTU2MCA1MjBWMzMwaDUwdi00NWg0NXY0NWg1NXYxOTB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTc2MCA1MjBWMzUwaDU1di04MGg0MHY4MGg1NXYxNzB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTk2NSA1MjBWMzQwaDEzMHYxODB6Ii8+CiAgICAgIDwvZz4KICAgICAgPGcgZmlsdGVyPSJ1cmwoI3MpIj4KICAgICAgICA8Y2lyY2xlIGN4PSIxNzAiIGN5PSIxODAiIHI9IjEyMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE2Ii8+CiAgICAgICAgPHRleHQgeD0iOTUiIHk9IjIyMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxTZWdvZSBVSSxBcmlhbCIgZm9udC1zaXplPSI5MiI+8J+NnTwvdGV4dD4KICAgICAgPC9nPgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjE2NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSI1MCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9IjgwMCI+8J+NnSBGb29kPC90ZXh0PgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjIzMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyOCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNjAwIj5SZXNlcnZhdGlvbnMgZm9yIDU8L3RleHQ+CiAgICAgIDxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjcwMCI+CiAgICAgICAgPHJlY3QgeD0iMzQwIiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iMzY1IiB5PSIzNDAiPkJvb2sgYWhlYWQ8L3RleHQ+PHJlY3QgeD0iNjE1IiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iNjQwIiB5PSIzNDAiPkZhbWlseS1mcmllbmRseTwvdGV4dD48cmVjdCB4PSI5MzAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI5NTUiIHk9IjM0MCI+U21hcnQgcGFjaW5nPC90ZXh0PgogICAgICA8L2c+CiAgICA8L3N2Zz4="/></div>
+<div class="content">
+<div class="title">🍝 Restaurants — BOOK AHEAD</div>
+<div class="meta">For a family of 5, reserve dinners in Venice, Limone, and Monterosso. Do not wing every dinner in August.<br/>
+              🔗 Restaurant links below</div>
+</div>
+</div>
+</div>
+<div class="p"><b>Also book:</b> Venice major sight timed entries, Lake Garda ferry plan once schedules align, Cinque Terre Train Card, Cinque Terre boat day, and any private transfer from the Lake Garda rail station to Limone.</div>
+</div>
+<div class="card">
+<div class="h2">🏨 Accommodation recommendations</div>
+<div class="h3">Venice — practical + Cannaregio / station-adjacent</div>
+<table>
+<tr><th>Hotel</th><th>Why it fits</th><th>KILLCRITIC</th><th>Link</th></tr>
+<tr><td>Hotel Abbazia</td><td>Charming former abbey, close to Santa Lucia train station, easy luggage.</td><td>Strong practical pick; may need 2 rooms.</td><td><a href="https://mobile.abbaziahotel.com/">Official site</a></td></tr>
+<tr><td>Hotel Antiche Figure</td><td>Grand Canal, across from station area, classic Venice feel.</td><td>May price higher, but logistics are excellent.</td><td><a href="https://www.hotelantichefigure.it/">Official site</a></td></tr>
+<tr><td>Combo Venezia</td><td>Cannaregio, larger-room/apartment-ish energy, good value angle.</td><td>Less classic hotel; verify family room setup.</td><td><a href="https://thisiscombo.com/en/destinations/venice">Official site</a></td></tr>
+</table>
+<div class="h3">Limone sul Garda — Carmen’s called-out town</div>
+<table>
+<tr><th>Hotel</th><th>Why it fits</th><th>KILLCRITIC</th><th>Link</th></tr>
+<tr><td>Hotel Splendid Palace</td><td>Close to center, pools, lake-view vacation energy.</td><td>Likely easiest hotel fit if pricing works.</td><td><a href="https://www.splendidlimone.com/en/">Official site</a></td></tr>
+<tr><td>Hotel Mercedes</td><td>Relaxed, nature/lake feel, strong value possibility.</td><td>Check room layout for family of 5.</td><td><a href="https://www.mercedeshotel.com/">Official site</a></td></tr>
+<tr><td>Park Hotel Imperial</td><td>Beautiful, wellness-forward, higher-end lake stay.</td><td>May blow budget; include only if pricing surprisingly works.</td><td><a href="https://www.parkhotelimperial.it/en">Official site</a></td></tr>
+</table>
+<div class="h3">Cinque Terre — Monterosso first</div>
+<table>
+<tr><th>Hotel</th><th>Why it fits</th><th>KILLCRITIC</th><th>Link</th></tr>
+<tr><td>Hotel Margherita</td><td>Old town, close to beach/shops/restaurants.</td><td>Great location; likely needs 2 rooms.</td><td><a href="https://www.hotelmonterosso.it/en/">Official site</a></td></tr>
+<tr><td>Hotel Villa Adriana</td><td>Fegina beach side, 500m from station, family rooms listed.</td><td>Very practical for this family.</td><td><a href="https://www.villaadriana.info/">Official site</a></td></tr>
+<tr><td>Hotel Palme</td><td>Near Fegina/new town side; practical beach access.</td><td>Verify current room inventory and cancellation terms.</td><td><a href="https://hotelpalme.eu/en/">Official site</a></td></tr>
+</table>
+<div class="p"><b>Apartment strategy:</b> Patty should curate apartment/Airbnb options, especially for Limone and Monterosso. Non-negotiables: real AC, washer, no brutal stairs, strong family reviews, and walkable location.</div>
+</div>
+<div class="card">
+<div class="h2">🍝 Restaurant recommendations</div>
+<div class="p"><b>Rule for this trip:</b> book the “special” dinners and leave casual lunches flexible. For a family of 5 in August, dinner reservations matter.</div>
+<table>
+<tr><th>Place</th><th>Where</th><th>Why</th><th>Booking</th></tr>
+<tr><td>Osteria Anice Stellato</td><td>Venice / Cannaregio</td><td>Authentic Venetian food, strong neighborhood fit.</td><td><a href="https://www.osterianicestellato.com/">Official site</a></td></tr>
+<tr><td>Trattoria Al Gatto Nero</td><td>Burano / Venice lagoon</td><td>Splurge lunch if doing Burano; iconic seafood.</td><td><a href="https://www.gattonero.com/">Official site</a></td></tr>
+<tr><td>Ristorante Monte Baldo</td><td>Limone sul Garda</td><td>Lake-town classic; check availability and terrace seating.</td><td><a href="https://www.visitlimonesulgarda.com/en/where-to-eat-limone-garda.htm">Limone dining directory</a></td></tr>
+<tr><td>Aqua Life Restaurant</td><td>Limone sul Garda</td><td>Modern lake-view option; good backup for easy family dinner.</td><td><a href="https://www.tripadvisor.com/Restaurant_Review-g227887-d27737772-Reviews-Aqua_Life_Restaurant-Limone_sul_Garda_Province_of_Brescia_Lombardy.html">Review page</a></td></tr>
+<tr><td>Ristorante Miky</td><td>Monterosso</td><td>Classic Cinque Terre seafood; reserve dinner.</td><td><a href="https://www.ristorantemiky.it/eng/">Official site</a></td></tr>
+<tr><td>Torre Aurora</td><td>Monterosso</td><td>Sea-view cocktails/dinner; excellent sunset energy.</td><td><a href="https://torreauroracinqueterre.it/en/">Official site</a></td></tr>
+<tr><td>Ristorante Belforte</td><td>Vernazza</td><td>View-heavy Ligurian seafood lunch/dinner.</td><td><a href="https://www.eng.ristorantebelforte.it/">Official site</a></td></tr>
+<tr><td>Nessun Dorma</td><td>Manarola</td><td>Famous aperitivo/pesto/wine view stop; use their app/queue rules.</td><td><a href="https://www.nessundormacinqueterre.com/">Official site</a></td></tr>
+</table>
+</div>
+<div class="card">
+<div class="h2">📅 Daily itinerary</div>
+<div class="h3">Day 1 — July 28: Arrive Venice + soft landing</div>
+<div class="p"><b>Anchor:</b> Grand Canal + Rialto evening. Start at hotel in Cannaregio/station area → settle in → walk toward Lista di Spagna → Cannaregio canals → Rialto Bridge → cicchetti/gelato → early dinner.</div>
+<div class="p"><b>Energy options:</b> If energized, continue to San Polo. If tired, stay in Cannaregio and do a simple canal dinner. Weather backup: covered bacaro crawl + early night.</div>
+<div class="h3">Day 2 — July 29: Classic Venice, but not too much</div>
+<div class="p"><b>Anchor:</b> St. Mark’s morning. Hotel → Rialto → Piazza San Marco → St. Mark’s Basilica timed entry → Doge’s Palace if the family wants one major interior → waterfront walk → late lunch → rest → Cannaregio dinner.</div>
+<div class="p"><b>BOOK AHEAD:</b> <a href="https://basilicasanmarco.skiperformance.com/en/store#/en/buy">St. Mark’s Basilica</a> and <a href="https://palazzoducale.visitmuve.it/en/visitor-information/">Doge’s Palace</a>. KILLCRITIC: one major sight is enough if heat/crowds are heavy.</div>
+<div class="h3">Day 3 — July 30: Lido beach day or lagoon color day</div>
+<div class="p"><b>Anchor option A:</b> Lido beach day. Cannaregio → vaporetto → Lido → beach chairs/lunch → back for dinner. This is the more Carmen-coded choice.</div>
+<div class="p"><b>Anchor option B:</b> Murano + Burano. Hotel → Fondamente Nove → Murano glass → Burano colors/lunch → return. Add <a href="https://www.gattonero.com/">Al Gatto Nero</a> if budget allows.</div>
+<div class="h3">Day 4 — July 31: Venice → Limone sul Garda</div>
+<div class="p"><b>Anchor:</b> arrive into Carmen’s lake town. Venice Santa Lucia → Verona/Desenzano/Peschiera by train → ferry or private transfer north to Limone → check in → lakeside walk → easy dinner.</div>
+<div class="p"><b>KILLCRITIC:</b> This is more complicated than Sirmione because Limone is not rail-direct. But this is the beauty tradeoff. Build in patience, use a transfer if needed, and make the arrival part of the experience.</div>
+<div class="h3">Day 5 — Aug 1: Lake Garda ferry day</div>
+<div class="p"><b>Anchor:</b> Limone ↔ Malcesine by boat. Hotel → Limone ferry dock → Malcesine crossing → castle/waterfront → lunch → optional cable car if skies are clear → ferry back → sunset dinner in Limone.</div>
+<div class="p"><b>BOOK/VERIFY:</b> <a href="https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-garda/">Navigazione Laghi official schedules</a>. Low energy: just Limone + swim + aperitivo. Weather backup: lemon museum/shops + long lunch.</div>
+<div class="h3">Day 6 — Aug 2: Slow Italian lake day</div>
+<div class="p"><b>Anchor:</b> swim + long lunch + lake town rhythm. Hotel/apartment → beach/pool → lemon shops → lakeside lunch → afternoon rest → golden-hour walk → dinner.</div>
+<div class="p"><b>Optional branch:</b> short boat hop or private lake cruise. KILLCRITIC: protect this day. This is the point of choosing Garda.</div>
+<div class="h3">Day 7 — Aug 3: Limone → Monterosso / Cinque Terre</div>
+<div class="p"><b>Anchor:</b> transfer + beach sunset. Limone → transfer/ferry south → rail connection via Milan/Genova/La Spezia depending schedule → Monterosso → check in → Fegina beach → dinner.</div>
+<div class="p"><b>KILLCRITIC:</b> Longest day. Do not add sightseeing. The win is arriving, dropping bags, and getting feet in the water.</div>
+<div class="h3">Day 8 — Aug 4: Monterosso + Vernazza swim/village day</div>
+<div class="p"><b>Anchor:</b> village + swim rhythm. Monterosso beach morning → train to Vernazza → harbor lunch → optional short viewpoint → train back → swim/rest → Monterosso dinner.</div>
+<div class="p"><b>BOOK/VERIFY:</b> <a href="https://www.parconazionale5terre.it/page.php?id=158">Cinque Terre Card</a>. Energized: early hike Monterosso → Vernazza. Low energy: train only.</div>
+<div class="h3">Day 9 — Aug 5: Cinque Terre boat day</div>
+<div class="p"><b>Anchor:</b> Cinque Terre from the water. Monterosso → ferry/private boat → coastline views of Vernazza, Manarola, Riomaggiore → swim stops if private tour → optional Portovenere → final dinner.</div>
+<div class="p"><b>BOOK AHEAD:</b> <a href="https://www.navigazionegolfodeipoeti.it/en/cinque-terre">Official Cinque Terre ferry</a> or vetted private boat via a well-reviewed platform like <a href="https://www.tripadvisor.com/Attractions-g187820-Activities-c61-t167-Monterosso_al_Mare_Cinque_Terre_Italian_Riviera_Liguria.html">Tripadvisor boat tours</a>. KILLCRITIC: do not skip this.</div>
+<div class="h3">Day 10 — Aug 6: Depart via Milan</div>
+<div class="p"><b>Anchor:</b> simple exit. Monterosso → Milano Centrale → MXP/LIN airport. Book a later flight if possible. If the flight is early, sleep near Milan airport the night before instead of gambling with morning trains.</div>
+</div>
+<div class="card">
+<div class="h2">🔗 Reservation tiles</div>
+<div class="grid2">
+<div class="attraction"><div class="img"><img alt="Venice reservations" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn5qkIFZlbmljZSI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGVhNWU5IiBzdG9wLW9wYWNpdHk9Ii45NSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN2MzYWVkIiBzdG9wLW9wYWNpdHk9Ii44NSIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNzAlIiBjeT0iMzAlIiByPSI3MCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgICAgIDxmaWx0ZXIgaWQ9InMiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEwIiBzdGREZXZpYXRpb249IjE4IiBmbG9vZC1jb2xvcj0iIzAwMCIgZmxvb2Qtb3BhY2l0eT0iLjI1Ii8+CiAgICAgICAgPC9maWx0ZXI+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNyKSIvPgogICAgICA8ZyBvcGFjaXR5PSIuMjUiIGZpbGw9IiMwYjEyMjAiPgogICAgICAgIDxyZWN0IHg9IjAiIHk9IjM2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTYwIi8+CiAgICAgICAgPHJlY3QgeD0iNDAiIHk9IjMzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjE1MCIgeT0iMjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjMwIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSIzMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjA1Ii8+PHJlY3QgeD0iNDIwIiB5PSIyNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyNTAiLz4KICAgICAgICA8cGF0aCBkPSJNNTYwIDUyMFYzMzBoNTB2LTQ1aDQ1djQ1aDU1djE5MHoiLz4KICAgICAgICA8cGF0aCBkPSJNNzYwIDUyMFYzNTBoNTV2LTgwaDQwdjgwaDU1djE3MHoiLz4KICAgICAgICA8cGF0aCBkPSJNOTY1IDUyMFYzNDBoMTMwdjE4MHoiLz4KICAgICAgPC9nPgogICAgICA8ZyBmaWx0ZXI9InVybCgjcykiPgogICAgICAgIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4MCIgcj0iMTIwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTYiLz4KICAgICAgICA8dGV4dCB4PSI5NSIgeT0iMjIwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLFNlZ29lIFVJLEFyaWFsIiBmb250LXNpemU9IjkyIj7wn5qkPC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn5qkIFZlbmljZTwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+Q2FuYWxzICsgQ2FubmFyZWdpbzwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div><div class="content"><div class="title">🎟️ Venice timed entries</div><div class="meta">BOOK AHEAD<br/>🔗 <a href="https://basilicasanmarco.skiperformance.com/en/store#/en/buy">St. Mark’s Basilica</a><br/>🔗 <a href="https://palazzoducale.visitmuve.it/en/visitor-information/">Doge’s Palace</a></div></div></div>
+<div class="attraction"><div class="img"><img alt="Garda ferries" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn42LIExpbW9uZSBzdWwgR2FyZGEiPgogICAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB4Mj0iMSIgeTE9IjAiIHkyPSIxIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzIyYzU1ZSIgc3RvcC1vcGFjaXR5PSIuOTUiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIgc3RvcC1vcGFjaXR5PSIuODUiLz4KICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjcwJSIgY3k9IjMwJSIgcj0iNzAlIj4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjIiLz4KICAgICAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICAgICAgPC9yYWRpYWxHcmFkaWVudD4KICAgICAgICA8ZmlsdGVyIGlkPSJzIiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNDAlIj4KICAgICAgICAgIDxmZURyb3BTaGFkb3cgZHg9IjAiIGR5PSIxMCIgc3RkRGV2aWF0aW9uPSIxOCIgZmxvb2QtY29sb3I9IiMwMDAiIGZsb29kLW9wYWNpdHk9Ii4yNSIvPgogICAgICAgIDwvZmlsdGVyPgogICAgICA8L2RlZnM+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNnKSIvPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjcikiLz4KICAgICAgPGcgb3BhY2l0eT0iLjI1IiBmaWxsPSIjMGIxMjIwIj4KICAgICAgICA8cmVjdCB4PSIwIiB5PSIzNjAiIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjE2MCIvPgogICAgICAgIDxyZWN0IHg9IjQwIiB5PSIzMzAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxOTAiLz48cmVjdCB4PSIxNTAiIHk9IjI5MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjIzMCIvPgogICAgICAgIDxyZWN0IHg9IjI1MCIgeT0iMzE1IiB3aWR0aD0iMTMwIiBoZWlnaHQ9IjIwNSIvPjxyZWN0IHg9IjQyMCIgeT0iMjcwIiB3aWR0aD0iOTAiIGhlaWdodD0iMjUwIi8+CiAgICAgICAgPHBhdGggZD0iTTU2MCA1MjBWMzMwaDUwdi00NWg0NXY0NWg1NXYxOTB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTc2MCA1MjBWMzUwaDU1di04MGg0MHY4MGg1NXYxNzB6Ii8+CiAgICAgICAgPHBhdGggZD0iTTk2NSA1MjBWMzQwaDEzMHYxODB6Ii8+CiAgICAgIDwvZz4KICAgICAgPGcgZmlsdGVyPSJ1cmwoI3MpIj4KICAgICAgICA8Y2lyY2xlIGN4PSIxNzAiIGN5PSIxODAiIHI9IjEyMCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE2Ii8+CiAgICAgICAgPHRleHQgeD0iOTUiIHk9IjIyMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxTZWdvZSBVSSxBcmlhbCIgZm9udC1zaXplPSI5MiI+8J+NizwvdGV4dD4KICAgICAgPC9nPgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjE2NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSI1MCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9IjgwMCI+8J+NiyBMaW1vbmUgc3VsIEdhcmRhPC90ZXh0PgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjIzMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyOCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNjAwIj5MYWtlICsgbGVtb24tdG93biBkcmFtYTwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div><div class="content"><div class="title">⛴️ Lake Garda ferries</div><div class="meta">BOOK/VERIFY SCHEDULES<br/>🔗 <a href="https://www.navigazionelaghi.it/biglietti-e-orari-lago-di-garda/">Navigazione Laghi</a><br/>Use for Limone/Malcesine ferry planning.</div></div></div>
+<div class="attraction"><div class="img"><img alt="Cinque reservations" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLim7UgQ2lucXVlIFRlcnJlIj4KICAgICAgPGRlZnM+CiAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeDI9IjEiIHkxPSIwIiB5Mj0iMSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmOTczMTYiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwZWE1ZTkiIHN0b3Atb3BhY2l0eT0iLjg1Ii8+CiAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICA8cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI3MCUiIGN5PSIzMCUiIHI9IjcwJSI+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjIyIi8+CiAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICAgICAgPGZpbHRlciBpZD0icyIgeD0iLTIwJSIgeT0iLTIwJSIgd2lkdGg9IjE0MCUiIGhlaWdodD0iMTQwJSI+CiAgICAgICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iMTAiIHN0ZERldmlhdGlvbj0iMTgiIGZsb29kLWNvbG9yPSIjMDAwIiBmbG9vZC1vcGFjaXR5PSIuMjUiLz4KICAgICAgICA8L2ZpbHRlcj4KICAgICAgPC9kZWZzPgogICAgICA8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIGZpbGw9InVybCgjZykiLz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI3IpIi8+CiAgICAgIDxnIG9wYWNpdHk9Ii4yNSIgZmlsbD0iIzBiMTIyMCI+CiAgICAgICAgPHJlY3QgeD0iMCIgeT0iMzYwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNjAiLz4KICAgICAgICA8cmVjdCB4PSI0MCIgeT0iMzMwIiB3aWR0aD0iODAiIGhlaWdodD0iMTkwIi8+PHJlY3QgeD0iMTUwIiB5PSIyOTAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIyMzAiLz4KICAgICAgICA8cmVjdCB4PSIyNTAiIHk9IjMxNSIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIyMDUiLz48cmVjdCB4PSI0MjAiIHk9IjI3MCIgd2lkdGg9IjkwIiBoZWlnaHQ9IjI1MCIvPgogICAgICAgIDxwYXRoIGQ9Ik01NjAgNTIwVjMzMGg1MHYtNDVoNDV2NDVoNTV2MTkweiIvPgogICAgICAgIDxwYXRoIGQ9Ik03NjAgNTIwVjM1MGg1NXYtODBoNDB2ODBoNTV2MTcweiIvPgogICAgICAgIDxwYXRoIGQ9Ik05NjUgNTIwVjM0MGgxMzB2MTgweiIvPgogICAgICA8L2c+CiAgICAgIDxnIGZpbHRlcj0idXJsKCNzKSI+CiAgICAgICAgPGNpcmNsZSBjeD0iMTcwIiBjeT0iMTgwIiByPSIxMjAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xNiIvPgogICAgICAgIDx0ZXh0IHg9Ijk1IiB5PSIyMjAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksU2Vnb2UgVUksQXJpYWwiIGZvbnQtc2l6ZT0iOTIiPuKbtTwvdGV4dD4KICAgICAgPC9nPgogICAgICA8dGV4dCB4PSIzNDAiIHk9IjE2NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSI1MCIgZmlsbD0iI2ZmZiIgZm9udC13ZWlnaHQ9IjgwMCI+4pu1IENpbnF1ZSBUZXJyZTwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+QmVhY2ggKyBib2F0IGRheTwvdGV4dD4KICAgICAgPGcgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgU2Vnb2UgVUksIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCIgZm9udC1zaXplPSIyMiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkyIiBmb250LXdlaWdodD0iNzAwIj4KICAgICAgICA8cmVjdCB4PSIzNDAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIyNjAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSIzNjUiIHk9IjM0MCI+Qm9vayBhaGVhZDwvdGV4dD48cmVjdCB4PSI2MTUiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI2NDAiIHk9IjM0MCI+RmFtaWx5LWZyaWVuZGx5PC90ZXh0PjxyZWN0IHg9IjkzMCIgeT0iMzEwIiByeD0iMjIiIHJ5PSIyMiIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI0NCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC4xNiIvPjx0ZXh0IHg9Ijk1NSIgeT0iMzQwIj5TbWFydCBwYWNpbmc8L3RleHQ+CiAgICAgIDwvZz4KICAgIDwvc3ZnPg=="/></div><div class="content"><div class="title">🚆 Cinque Terre Train Card</div><div class="meta">BOOK AHEAD / PRACTICAL ESSENTIAL<br/>🔗 <a href="https://www.parconazionale5terre.it/page.php?id=158">Official park card info</a></div></div></div>
+<div class="attraction"><div class="img"><img alt="Boat tour" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSLwn5ul77iPIEJvYXQgRGF5cyI+CiAgICAgIDxkZWZzPgogICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHgyPSIxIiB5MT0iMCIgeTI9IjEiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDZiNmQ0IiBzdG9wLW9wYWNpdHk9Ii45NSIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjJjNTVlIiBzdG9wLW9wYWNpdHk9Ii44NSIvPgogICAgICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICAgPHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNzAlIiBjeT0iMzAlIiByPSI3MCUiPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yMiIvPgogICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgICAgIDxmaWx0ZXIgaWQ9InMiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjEwIiBzdGREZXZpYXRpb249IjE4IiBmbG9vZC1jb2xvcj0iIzAwMCIgZmxvb2Qtb3BhY2l0eT0iLjI1Ii8+CiAgICAgICAgPC9maWx0ZXI+CiAgICAgIDwvZGVmcz4KICAgICAgPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiBmaWxsPSJ1cmwoI2cpIi8+CiAgICAgIDxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0idXJsKCNyKSIvPgogICAgICA8ZyBvcGFjaXR5PSIuMjUiIGZpbGw9IiMwYjEyMjAiPgogICAgICAgIDxyZWN0IHg9IjAiIHk9IjM2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iMTYwIi8+CiAgICAgICAgPHJlY3QgeD0iNDAiIHk9IjMzMCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjE5MCIvPjxyZWN0IHg9IjE1MCIgeT0iMjkwIiB3aWR0aD0iNzAiIGhlaWdodD0iMjMwIi8+CiAgICAgICAgPHJlY3QgeD0iMjUwIiB5PSIzMTUiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjA1Ii8+PHJlY3QgeD0iNDIwIiB5PSIyNzAiIHdpZHRoPSI5MCIgaGVpZ2h0PSIyNTAiLz4KICAgICAgICA8cGF0aCBkPSJNNTYwIDUyMFYzMzBoNTB2LTQ1aDQ1djQ1aDU1djE5MHoiLz4KICAgICAgICA8cGF0aCBkPSJNNzYwIDUyMFYzNTBoNTV2LTgwaDQwdjgwaDU1djE3MHoiLz4KICAgICAgICA8cGF0aCBkPSJNOTY1IDUyMFYzNDBoMTMwdjE4MHoiLz4KICAgICAgPC9nPgogICAgICA8ZyBmaWx0ZXI9InVybCgjcykiPgogICAgICAgIDxjaXJjbGUgY3g9IjE3MCIgY3k9IjE4MCIgcj0iMTIwIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTYiLz4KICAgICAgICA8dGV4dCB4PSI5NSIgeT0iMjIwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLFNlZ29lIFVJLEFyaWFsIiBmb250LXNpemU9IjkyIj7wn5ul77iPPC90ZXh0PgogICAgICA8L2c+CiAgICAgIDx0ZXh0IHg9IjM0MCIgeT0iMTY1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBTZWdvZSBVSSwgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsIiBmb250LXNpemU9IjUwIiBmaWxsPSIjZmZmIiBmb250LXdlaWdodD0iODAwIj7wn5ul77iPIEJvYXQgRGF5czwvdGV4dD4KICAgICAgPHRleHQgeD0iMzQwIiB5PSIyMzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjgiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjYwMCI+UmVzZXJ2ZSB0aGUgbWFnaWM8L3RleHQ+CiAgICAgIDxnIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIFNlZ29lIFVJLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii45MiIgZm9udC13ZWlnaHQ9IjcwMCI+CiAgICAgICAgPHJlY3QgeD0iMzQwIiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iMzY1IiB5PSIzNDAiPkJvb2sgYWhlYWQ8L3RleHQ+PHJlY3QgeD0iNjE1IiB5PSIzMTAiIHJ4PSIyMiIgcnk9IjIyIiB3aWR0aD0iMzAwIiBoZWlnaHQ9IjQ0IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjE2Ii8+PHRleHQgeD0iNjQwIiB5PSIzNDAiPkZhbWlseS1mcmllbmRseTwvdGV4dD48cmVjdCB4PSI5MzAiIHk9IjMxMCIgcng9IjIyIiByeT0iMjIiIHdpZHRoPSIzMDAiIGhlaWdodD0iNDQiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMTYiLz48dGV4dCB4PSI5NTUiIHk9IjM0MCI+U21hcnQgcGFjaW5nPC90ZXh0PgogICAgICA8L2c+CiAgICA8L3N2Zz4="/></div><div class="content"><div class="title">🛥️ Cinque Terre boat day</div><div class="meta">BOOK AHEAD / HIGH-DEMAND<br/>🔗 <a href="https://www.navigazionegolfodeipoeti.it/en/cinque-terre">Official ferry tickets</a><br/>🔗 <a href="https://www.tripadvisor.com/Attractions-g187820-Activities-c61-t167-Monterosso_al_Mare_Cinque_Terre_Italian_Riviera_Liguria.html">Well-reviewed private boat options</a></div></div></div>
+</div>
+</div>
+<div class="card">
+<div class="h2">🏁 Final recommendation</div>
+<div class="p"><b>Proceed with Option D:</b> Venice → Limone sul Garda → Cinque Terre.</div>
+<div class="p">This is the best Carmen-specific itinerary because it honors what she actually asked for: gorgeous water, easy-feeling days, local vacation energy, walkable towns, food, gelato, and a little bit of magic without turning the trip into a sweaty August checklist.</div>
+</div>
+</div>
+<div class="small" style="margin-top:16px;">DLG Personal Travel Planner • Final Signature Export • Links should be rechecked at booking for live pricing, cancellation terms, and family room availability.</div>
+
+<div class="row">
+<div class="card">
+<div class="h2">💸 Estimated Trip Budget Breakdown (Family of 5)</div>
+<div class="p">
+      Honest KILLCRITIC estimate for late July / early August in Italy with Venice + Lake Garda + Cinque Terre:
+      <b>$11,500–$15,500 total</b> depending on flights, hotel/apartment choices, and boat/tour upgrades.
+    </div>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Estimated Cost</th>
+<th>KILLCRITIC Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✈️ Flights (IAH → Venice / Milan → IAH)</td>
+<td>$4,500–$6,500 total</td>
+<td>Summer Europe pricing is brutal. Open-jaw flights usually make the most sense here and prevent backtracking.</td>
+</tr>
+<tr>
+<td>🏨 Venice Accommodations (3 nights)</td>
+<td>$1,200–$1,900</td>
+<td>Hotel + apartment hybrid recommended. Venice family rooms are expensive.</td>
+</tr>
+<tr>
+<td>🌊 Lake Garda / Limone Accommodations (3 nights)</td>
+<td>$1,000–$1,800</td>
+<td>Apartment likely gives best value here — especially for lake views + family space.</td>
+</tr>
+<tr>
+<td>🚤 Cinque Terre Accommodations (3 nights)</td>
+<td>$1,100–$2,000</td>
+<td>Monterosso pricing spikes hard in August. Book EARLY.</td>
+</tr>
+<tr>
+<td>🚆 Trains + Transfers</td>
+<td>$500–$900</td>
+<td>Includes high-speed trains, local trains, ferries, taxis, and Garda transfer logistics.</td>
+</tr>
+<tr>
+<td>🍝 Food + Wine + Gelato</td>
+<td>$1,800–$3,000</td>
+<td>Depends heavily on how often you do seafood dinners, wine, and waterfront dining.</td>
+</tr>
+<tr>
+<td>🚤 Boat Days + Attractions</td>
+<td>$600–$1,200</td>
+<td>Cinque Terre boat day + Garda ferries + Venice attractions + optional tours.</td>
+</tr>
+<tr>
+<td>🛍️ Shopping + Extras</td>
+<td>$500–$1,500+</td>
+<td>Completely variable. Italy has a way of making everyone suddenly need linen clothing and leather goods.</td>
+</tr>
+</tbody>
+</table>
+<div class="divider"></div>
+<div class="p">
+<b>Most realistic “comfortable sweet spot” budget:</b><br/>
+<span class="pill">$13K–$14.5K total trip cost</span>
+<span class="pill">Flights included</span>
+<span class="pill">Mix of hotels + apartments</span>
+<span class="pill">Boat days included</span>
+<span class="pill">Nice dinners without going insane</span>
+</div>
+<div class="p">
+<b>KILLCRITIC savings advice:</b><br/>
+      The smartest place to save money is accommodations — NOT experiences.
+      Keep:
+      <ul>
+<li>the Cinque Terre boat day</li>
+<li>Lake Garda ferries</li>
+<li>great dinners</li>
+<li>good locations</li>
+</ul>
+      Save by:
+      <ul>
+<li>using apartments in Garda and Cinque Terre</li>
+<li>avoiding luxury Venice hotels</li>
+<li>booking trains early</li>
+<li>limiting expensive guided tours</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
